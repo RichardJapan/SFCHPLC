@@ -1,0 +1,22 @@
+﻿厂商,型号,定位,产地,流量下限,流量上限,最高压力bar,柱内径,特点,来源链接,备注
+Agilent,1260 Infinity III SFC,分析型,进口,,5,600,4.6 mm 级,进样 0.1–90 µL；可升级为 SFC/UHPLC 混合（UHPLC 800 bar）,https://www.agilent.com/en/product/liquid-chromatography/hplc-systems/sfc-solutions/1260-sfc-system,标称下限 0.001
+Waters,ACQUITY UPC2,分析型,进口,,4,413（≤3 mL/min 泵）,2.1–4.6 mm,PDA；可配 QDa；21 CFR 体系成熟,https://www.waters.com/nextgen/us/en/products/chromatography/chromatography-systems/acquity-upc2-system.html,标称下限 0.010
+Shimadzu,Nexera UC,分析型,进口,,5,660,2.0–4.6 mm,可在线 SFE-SFC；背压阀 0.7 µL，可不分流接质谱,https://www.ssi.shimadzu.com/products/liquid-chromatography/sfc/nexera-uc/spec.html,下限未在规格页给出
+JASCO,SFC-4000,分析型,进口,,7,未公布,4.6 / 10 mm,可配圆二色检测器；CO2 泵免冷水机,https://jascoinc.com/products/chromatography/supercritical-fluid-chromatography/models/analytical-sfc-sfc-4000/,
+汉邦科技,SFC-Lab20,分析/半制备,国产,1,20,250,4.6 / 10 mm,UV 190–700 nm；柱温至 70 ℃,https://www.hanbon.com.cn/product/sfc-supercritical-fluid-chromatography-system/,下限取自招股问询
+JASCO,半制备 SFC,半制备,进口,3,50,未公布,10 / 20 mm,开放床馏分收集；多检测器,https://jascoinc.com/products/chromatography/supercritical-fluid-chromatography/models/prep-sfc/,
+BUCHI,Sepiatec SFC-50,半制备,进口,,50,400,4–16 mm,8 馏分，可选 195；台式 56 cm 宽,https://assets.buchi.com/image/upload/v1773915489/pdf/Brochures/PB_11595857_Sepiatec_SFC_Systems_zh.pdf,
+Waters,SFC Prep 150 Mgm,制备,进口,20,150,300,19 / 30 mm,6 馏分+废液；回收率 >90%；可配 QDa,https://www.waters.com/nextgen/us/en/products/chromatography/chromatography-systems/sfc-prep-150-mgm-system.html,
+Shimadzu,Nexera UC Prep,制备,进口,10,150,未公布,10–30 mm,LotusStream，96.7% 回收（1% 芳樟醇）,https://www.ssi.shimadzu.com/products/liquid-chromatography/sfc/nexera-uc-prep/features.html,
+PIC Solution,PICLab Hybrid,制备,进口,,150,未公布,未公布,分析与制备同机；4–6 馏分,https://www.selectscience.net/product/hybrid-supercritical-fluid-chromatography-systems,
+JASCO,PR-4088,制备,进口,,200,未公布,10–30 mm,8 馏分旋风分离；100 mg–100 g/天,https://jascoinc.com/products/chromatography/supercritical-fluid-chromatography/models/prep-sfc/,含改性剂
+Teledyne,ACCQPrep SFC,制备,进口,50,200,414,20 / 30 mm,95% 以上回收（经销商标称）；PeakTrak,https://teledynelabs.com/en-us/resources/Documents/Brochures-Datasheets/ACCQPrep-SFC-DataSheet.pdf,
+BUCHI,Sepiatec SFC-250,制备,进口,,250,400,15–30 mm,8 馏分，可选 195；台式 72 cm 宽,https://assets.buchi.com/image/upload/v1773915489/pdf/Brochures/PB_11595857_Sepiatec_SFC_Systems_zh.pdf,
+汉邦科技,SFC-Lab150,制备,国产,20,150,250,20 / 30 mm,6 出口；无柱温箱,https://www.hanbon.com.cn/product/sfc-supercritical-fluid-chromatography-system/,下限取自招股问询同级型号
+Waters,SFC Prep 350,大制备,进口,200,350,320,30 / 50 mm,6 个 1 L 分离器；单针至 800 mg,https://www.waters.com/nextgen/us/en/products/chromatography/chromatography-systems/sfc-prep-350-system.html,
+汉邦科技,SFC-SEP350,大制备,国产,70,350,200,DAC50,6 出口,https://www.hanbon.com.cn/product/sfc-supercritical-fluid-chromatography-system/,
+BUCHI,Sepiatec SFC-660,大制备,进口,,660,400,30–50 mm,带 CO2 回收；进样环 10 mL,https://assets.buchi.com/image/upload/v1773915489/pdf/Brochures/PB_11595857_Sepiatec_SFC_Systems_zh.pdf,
+汉邦科技,SFC-SEP600,大制备,国产,120,600,200,DAC80,6 出口,https://www.hanbon.com.cn/product/sfc-supercritical-fluid-chromatography-system/,
+汉邦科技,SFC-SEP1000,工业,国产,200,1000,200,DAC100,带 CO2 回收,https://www.hanbon.com.cn/product/sfc-supercritical-fluid-chromatography-system/,
+汉邦科技,SFC-SEP2500,工业,国产,500,2500,200,DAC150 / 200,带 CO2 回收,https://www.hanbon.com.cn/product/sfc-supercritical-fluid-chromatography-system/,
+Novasep,Prochrom Supersep,工业,进口,600,3000,未核实,未核实,流量单位为 g/min；现供货状态需确认,https://pdf.dfcfw.com/pdf/H2_AN202408081639198694_1.PDF,g/min

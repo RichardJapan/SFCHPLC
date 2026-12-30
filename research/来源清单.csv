@@ -1,0 +1,71 @@
+﻿编号,类型,标题,链接,用到的信息
+1,官方,Waters ACQUITY UPC2 产品页,https://www.waters.com/nextgen/us/en/products/chromatography/chromatography-systems/acquity-upc2-system.html,413 bar，0.010–4.000 mL/min。页面 FAQ 另写有 20 MPa，与规格表不一致
+2,官方,Waters SFC Prep 150 Mgm 产品页,https://www.waters.com/nextgen/us/en/products/chromatography/chromatography-systems/sfc-prep-150-mgm-system.html,20–150 mL/min，300 bar，19/30 mm 柱
+3,官方,Waters SFC Prep 350 产品页,https://www.waters.com/nextgen/us/en/products/chromatography/chromatography-systems/sfc-prep-350-system.html,200–350 mL/min，100–320 bar。FAQ 写 400 bar，与规格表不一致
+4,官方,Waters SFE 停产通知,https://www.waters.com/nextgen/gb/en/support/sfe-end-of-life-notification.html,SFE 停产，支持至 2025-12-31；写明不影响 UPC2 与制备 SFC
+5,报告/媒体,Waters 完成与 BD 生物科学及诊断业务合并,https://www.chromatographyonline.com/view/waters-completes-combination-with-bd-biosciences-and-diagnostic-solutions-businesses,2026 年 2 月
+6,官方,Agilent 1260 Infinity III SFC 产品页,https://www.agilent.com/en/product/liquid-chromatography/hplc-systems/sfc-solutions/1260-sfc-system,600 bar，0.001–5 mL/min，进样 0.1–90 µL
+7,官方,Agilent 1260 Infinity III SFC/UHPLC 混合系统,https://www.agilent.com/en/product/liquid-chromatography/hplc-systems/sfc-solutions/1260-sfc-uhplc-hybrid-system,SFC 600 bar，UHPLC 800 bar
+8,官方,Agilent 1290 Infinity II 制备液相产品页,https://www.agilent.com/en/product/liquid-chromatography/hplc-systems/preparative-hplc-systems/1290-infinity-ii-preparative-lc-system,1–200 mL/min，20–600 bar，4.6–50 mm 柱
+9,官方,Agilent SFC 二氧化碳供气说明,https://lc.help.agilent.com/en/4540249355-1-171136788883294731-20.htm,分析型 CO2 用量与钢瓶续航
+10,官方,Shimadzu Nexera UC 规格页,https://www.ssi.shimadzu.com/products/liquid-chromatography/sfc/nexera-uc/spec.html,66 MPa，5 mL/min，背压阀死体积 0.7 µL
+11,官方,Shimadzu Nexera UC Prep 产品页,https://www.ssi.shimadzu.com/products/liquid-chromatography/sfc/nexera-uc-prep/features.html,10–150 mL/min；LotusStream 回收率 96.7%（对照 78.0%，1% 芳樟醇）
+12,官方,JASCO 制备 SFC 产品页,https://jascoinc.com/products/chromatography/supercritical-fluid-chromatography/models/prep-sfc/,混合、半制备与 PR-4088
+13,官方,JASCO SFC-4000 分析型产品页,https://jascoinc.com/products/chromatography/supercritical-fluid-chromatography/models/analytical-sfc-sfc-4000/,0.5–7 mL/min；CO2 泵为帕尔贴控温，无需冷水机
+14,官方,BUCHI Sepiatec SFC 中文样本,https://assets.buchi.com/image/upload/v1773915489/pdf/Brochures/PB_11595857_Sepiatec_SFC_Systems_zh.pdf,SFC-50 / 250 / 660 逐项参数
+15,官方,Teledyne ACCQPrep SFC 数据表,https://teledynelabs.com/en-us/resources/Documents/Brochures-Datasheets/ACCQPrep-SFC-DataSheet.pdf,50–200 mL/min，414 bar
+16,官方,培安科技：ACCQPrep SFC,https://www.pynnco.com/products_detail/34.html,国内经销页；标称 200 mL/min 时回收率 95% 以上
+17,官方,Teledyne ACCQPrep SFC 重要安全信息,https://www.teledyneisco.com/en-us/Chromatography_/Chromatography%20Documents/Manuals/ACCQPrep%20SFC%20Important%20Info.pdf,通风、CO2 报警 5000 ppm、排气要求
+18,报告/媒体,PIC Solution 混合型 SFC（SelectScience）,https://www.selectscience.net/product/hybrid-supercritical-fluid-chromatography-systems,制备模式 100 或 150 mL/min
+19,官方,汉邦科技 SFC 系统产品页,https://www.hanbon.com.cn/product/sfc-supercritical-fluid-chromatography-system/,六个型号参数表
+20,官方,汉邦科技 IPO 问询回复（2025-02 披露）,https://pdf.dfcfw.com/pdf/H2_AN202502101642945427_1.PDF,“国内制备型 SFC 每年的市场规模不超过 1 亿元”；SFC 客户与市占率
+21,官方,汉邦科技 IPO 问询回复（2024-08 披露）,https://pdf.dfcfw.com/pdf/H2_AN202408081639198694_1.PDF,SFC-SEP2500 销售、毛利率、流速范围对比、研制年份
+22,官方,汉邦科技 2025 年年度报告,https://stockmc.xueqiu.com/202604/688755_20260425_NFWB.pdf,营收 7.35 亿元；CRO 手性分离需求恢复带动 SFC 订单
+23,报告/媒体,仪器信息网：汉邦 SFC-Lab20,https://www.instrument.com.cn/show/C284216.html,参考价 65–80 万元，非成交价
+24,报告/媒体,仪器信息网：超临界流体色谱仪排行（2025-02）,https://www.instrument.com.cn/news/rank-6605.shtml,各型号平台参考价
+25,官方,复旦大学超临界色谱系统采购公告,https://xxgk.fudan.edu.cn/6c/13/c17520a748563/page.htm,2025-09；预算 90 万元，限价 88.2 万元
+26,官方,福州大学拟购进口 SFC 论证公示,https://xwgk.fzu.edu.cn/info/1017/17670.htm,2022-06；预算 64.5 万元
+27,官方,复旦大学 HPLC 国际招标结果（2019）,https://czzx.fudan.edu.cn/_upload/article/files/9a/a3/704efad941a49753f74f832b2743/9b2a22c4-50d3-4775-bca5-0ef24aaf0adb.pdf,1260 Infinity II，单价 24.475 万元
+28,官方,复旦大学半制备 HPLC 中标公告（2021）,https://czzx.fudan.edu.cn/_upload/article/files/e6/4d/e1d13971483bb5a39d8f2e416d21/3b992fe0-ed80-4072-a831-01f24c078a64.pdf,1260 Infinity II，44.1 万元
+29,报告/媒体,Mordor Intelligence：SFC 市场,https://www.mordorintelligence.com/industry-reports/supercritical-fluid-chromatography-market,2025 年 17.8 亿美元
+30,报告/媒体,The Insight Partners：SFC 市场,https://www.theinsightpartners.com/reports/supercritical-fluid-chromatography-market,2025 年 1.64 亿美元
+31,报告/媒体,Prof Research：SFC 市场,https://marketresearch.com/Prof-Research-v4036/Supercritical-Fluid-Chromatography-SFC-Global-40100394,2025 年 0.7–1.2 亿美元
+32,报告/媒体,Reanin：SFC 市场,https://www.reanin.com/reports/supercritical-fluid-chromatography-market,2025 年 16.2 亿美元
+33,报告/媒体,Intel Market Research：SFC 市场,https://www.intelmarketresearch.com/supercritical-fluid-chromatograph-market-25729,2025 年 15.9 亿美元
+34,报告/媒体,Global Growth Insights：SFC 市场,https://www.globalgrowthinsights.com/market-reports/supercritical-fluid-chromatograph-market-119462,2026 年 18.3 亿美元
+35,报告/媒体,观研报告网：2025 上半年色谱仪中标,https://www.chinabaogao.com/detail/774881.html,进口金额占比 72.68%
+36,官方,Sartorius：原 Novasep 色谱设备业务,https://www.sartorius.com/en/pr/novasep-equipment-solutions-integration,现有产品线页面未列出 SFC
+37,官方,合全药业：Prep-HPLC / SFC / SMB,https://sta.wuxiapptec.com/services-solutions/drug-substance/enabling-technology-platform/preparative-chromatography-hplc-service/,SFC 3 套，10–15 cm 柱
+38,官方,药明康德化学：分析与纯化,https://chemistry.wuxiapptec.com/analysis-purification,每年 50 万个样品；手性分离达数百公斤
+39,官方,睿智化学：SFC 手性分离,https://chempartner.com/meeting-chiral-separation-efficiency-needs-in-pharmaceutical-discovery-with-supercritical-fluid-chromatography,多公斤级，含 GMP 条件
+40,论文/专利,制备手性色谱三案例（Molecules 2017）,https://pmc.ncbi.nlm.nih.gov/articles/PMC6155825,NPLC 与 SFC 放大的实测产率与溶剂用量
+41,论文/专利,LCGC：SFC 纯化药物分子的实践进展,https://chromatographyonline.com/view/practical-advances-sfc-purification-pharmaceutical-molecules,手性溶剂 −60~70%；非手性约快 3 倍
+42,论文/专利,制备 HPLC 与制备 SFC 的㶲生命周期比较（Green Chem. 2009）,https://pubs.rsc.org/en/content/articlehtml/2009/gc/b901151j,全产业链口径下 SFC 资源消耗反而高 34.3%
+43,论文/专利,SFC 馏分收集技术综述（TrAC 2022）,https://par.nsf.gov/servlets/purl/10346412,CO2 膨胀约 500 倍；气溶胶可造成 20–30% 损失
+44,论文/专利,首个 SFC 实验室间研究，19 家实验室（2018）,https://doi.org/10.1016/j.jpba.2018.08.042,经 PubMed 检索
+45,论文/专利,SFC 多品牌实验室间研究，21 家实验室（2021）,https://doi.org/10.1016/j.jpba.2021.114206,经 PubMed 检索；Agilent、Shimadzu、Waters
+46,论文/专利,三品牌 SFC 方法转移与仪器比对（2026）,https://doi.org/10.1016/j.chroma.2026.467033,经 PubMed 检索
+47,论文/专利,SFC 分离中意外生成碳酸盐（AstraZeneca，2020）,https://doi.org/10.1016/j.chroma.2020.461172,经 PubMed 检索
+48,论文/专利,分析型 SFC 微量纯化（Merck，2022）,https://doi.org/10.1016/j.chroma.2022.462829,经 PubMed 检索
+49,论文/专利,水与 TFA 对多肽 SFC 保留的影响（2024）,https://doi.org/10.1016/j.chroma.2024.465203,经 PubMed 检索
+50,论文/专利,SFC-HRMS 筛查欧洲污水 PFAS（2025）,https://doi.org/10.1021/acs.est.5c06876,经 PubMed 检索；15 国 30 座污水厂
+51,论文/专利,地下水持久性迁移性化学品 SFC-HRMS（2026）,https://doi.org/10.1021/acs.est.5c13984,经 PubMed 检索；82 个样品、180 种目标物
+52,论文/专利,亚硝胺检测方法的可持续性比较（2026）,https://doi.org/10.1002/elps.70067,经 PubMed 检索；SFC 4 分钟分离 16 种亚硝胺
+53,论文/专利,SFC 食品分析综述（Anal. Methods 2026）,https://pubs.rsc.org/en/content/articlepdf/2026/ay/d6ay00698a,2023–2025 文献
+54,论文/专利,2013–2022 新药手性分析,https://pmc.ncbi.nlm.nih.gov/articles/PMC10895675/,FDA 小分子新药中单一对映体占 56–62%
+55,报告/媒体,USP 拟新增 SFC 通则（GMP Compliance 报道）,https://www.gmp-compliance.org/gmp-news/usp-plans-new-general-chapter-on-supercritical-fluchromatography-sfc,2026-04-02 发布大纲，意见截止 2026-05-28
+56,官方,美国 EPA 二氯甲烷风险管理页,https://www.epa.gov/assessing-and-managing-chemicals-under-tsca/risk-management-methylene-chloride,2024 年规则已于 2026-09 被法院撤销
+57,官方,GBZ 2.1—2019 工作场所化学有害因素限值,https://wjw.sz.gov.cn/attachment/1/1486/1486149/8514965.pdf,CO2：PC-TWA 9000、PC-STEL 18000 mg/m³
+58,官方,TSG 21—2016 固定式压力容器安全技术监察规程,https://bwc.shutcm.edu.cn/_upload/article/files/a5/09/6bdb99e94565bbac26468c785e58/64123017-682d-4e66-84d8-d3632952e8f4.pdf,适用范围三条件。2025 年已有修订稿公开，请核对现行版
+59,报告/媒体,ChemicalBook：乙腈报价（2026-06-30）,https://m.chemicalbook.com/PriceInfo_998737.htm,5700–12000 元/吨
+60,报告/媒体,仪器信息网：华谱科仪 S6000,https://www.instrument.com.cn/show/C460996.html,45/62 MPa，0.001–10 mL/min
+61,报告/媒体,仪器信息网：依利特 EClassical 3100,https://www.instrument.com.cn/show/C228491.html,45 MPa，0.001–10 mL/min
+62,论文/专利,US8419936B2 低噪声背压调节器,https://patents.google.com/patent/US8419936,Agilent；2010 年申请
+63,论文/专利,US6413428B1 制备 SFC 高压收集,https://patents.google.com/patent/US6413428,Berger/Waters；页面显示已到期
+64,论文/专利,US6648609B2 泵作压力源的 SFC,https://patents.google.com/patent/US6648609,Berger/Waters；页面显示已到期
+65,论文/专利,US9205350B2 常压气液分离收集,https://patents.google.com/patent/US9205350B2/cg-RX-API-DMAC7.html,Waters；页面显示有效
+66,论文/专利,US9649576 导流板式气液分离器,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9649576,2012 年欧洲优先权
+67,论文/专利,EP3961210A1 色谱用气液分离器,https://data.epo.org/gpi/EP3961210A1,2017 年德国优先权
+68,论文/专利,US10399031 动态与静态两级背压,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10399031,2012 年优先权
+69,论文/专利,CN204734986U 旋流式气液分离器,https://patents.google.com/patent/CN204734986U/zh,汉邦科技，2015-06-23 申请的实用新型
+70,官方,Waters 产品专利清单,https://www.waters.com/nextgen/en/about-waters/corporate-governance/patents.html,UPC2 对应 13 件美国专利
